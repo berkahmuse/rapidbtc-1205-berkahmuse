@@ -1,8 +1,8 @@
 """Rapid BTC Call Sprint entry for @berkahmuse.
 
-Writes one committed Bitcoin call to /output/entry.txt.
-The call: after the break below $46,000 flushed leveraged longs and
-reset funding, crowded shorts fuel a relief squeeze back up.
+One committed call, written to /output/entry.txt: the break below
+$46,000 flushed leveraged longs and reset funding, so crowded shorts
+fuel a relief squeeze back to $48,800 within 72 hours.
 """
 
 from pathlib import Path
